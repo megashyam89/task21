@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="my-list">
+    <li>Item A</li>
+    <li>Item B</li>
+    <li>Item C</li>
+</ul>
+
+<script>
+const list = document.getElementById("my-list");
+
+list.innerHTML = `
+    <li>New Item 1</li>
+    <li>New Item 2</li>
+    <li>New Item 3</li>
+`;
+</script>
+</body>
+</html>
